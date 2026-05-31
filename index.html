@@ -1,227 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  />
-  <title>Healthy Heart Awareness Program</title>
-
-  <meta
-    name="description"
-    content="Join the Healthy Heart Awareness Program hosted by Arul's Alpha Academy and learn how to build a healthier future through heart health awareness."
-  />
-
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Healthy Heart Awareness Program</title>
+<meta name="description" content="Healthy Heart Awareness Program hosted by Arul's Alpha Academy">
+<style>
+:root{--primary:#0ea5a4;--secondary:#2563eb;--bg:#f8fafc;--dark:#0f172a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--dark);line-height:1.6}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem;background:linear-gradient(135deg,#eefdfd,#eef4ff)}
+.container{width:min(1100px,92%);margin:auto}
+h1{font-size:clamp(2.5rem,6vw,5rem)}
+.badge{display:inline-block;background:#dff7f6;color:#0f766e;padding:.6rem 1rem;border-radius:999px;margin-bottom:1rem}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin:2rem 0}
+.card,.feature,.info{background:#fff;padding:1.5rem;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,.08)}
+.btn{display:inline-block;padding:1rem 2rem;border-radius:999px;background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;text-decoration:none;font-weight:bold}
+section{padding:4rem 0}
+h2{text-align:center;margin-bottom:2rem}
+.countdown{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.time{background:#fff;padding:1rem;border-radius:18px;min-width:100px;box-shadow:0 10px 25px rgba(0,0,0,.08);text-align:center}
+.time span{font-size:2rem;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+footer{text-align:center;padding:2rem;background:#fff}
+</style>
 </head>
 <body>
 
-  <!-- Hero Section -->
-  <header class="hero">
-    <div class="hero-content">
-      <span class="badge">Community Health Initiative</span>
+<section class="hero">
+<div class="container">
+<div class="badge">Hosted by Arul's Alpha Academy</div>
+<h1>Healthy Heart Awareness Program</h1>
+<p>Educating the community about heart health, preventive care, healthy lifestyle choices, and regular health screenings.</p>
 
-      <h1>Healthy Heart Awareness Program</h1>
+<div class="meta">
+<div class="card"><strong>📅 Date</strong><br>14 June 2026</div>
+<div class="card"><strong>⏰ Time</strong><br>04:00 PM</div>
+<div class="card"><strong>📍 Venue</strong><br>Kannada Bhavan</div>
+</div>
 
-      <p class="subtitle">
-        Hosted by <strong>Arul's Alpha Academy</strong> to promote heart
-        health, preventive care, and healthier lifestyle choices.
-      </p>
+<a class="btn" href="PLACE_GOOGLE_FORM_LINK_HERE" target="_blank">RSVP Now</a>
+</div>
+</section>
 
-      <div class="event-meta">
-        <div class="meta-card">
-          <span>📅</span>
-          <p>14 June 2026</p>
-        </div>
+<section>
+<div class="container">
+<h2>Countdown to the Event</h2>
+<div class="countdown" id="countdown">
+<div class="time"><span id="days">0</span><div>Days</div></div>
+<div class="time"><span id="hours">0</span><div>Hours</div></div>
+<div class="time"><span id="minutes">0</span><div>Minutes</div></div>
+<div class="time"><span id="seconds">0</span><div>Seconds</div></div>
+</div>
+<p id="status" style="text-align:center;margin-top:1rem;"></p>
+</div>
+</section>
 
-        <div class="meta-card">
-          <span>⏰</span>
-          <p>04:00 PM</p>
-        </div>
+<section>
+<div class="container">
+<h2>About the Event</h2>
+<div class="card">
+<p>Heart health is one of the most important foundations of overall wellbeing. Many cardiovascular conditions can be prevented through awareness, healthy habits, early detection, and regular medical guidance. The Healthy Heart Awareness Program is designed to help individuals and families understand how everyday choices influence long‑term health.</p>
+<br>
+<p>Participants will learn about preventive care, balanced nutrition, physical activity, stress management, and the importance of routine health screenings. The program aims to provide practical, easy-to-follow strategies that can be applied in daily life.</p>
+<br>
+<p>Attendees can expect engaging discussions, expert insights, wellness guidance, and opportunities to ask questions. Whether you want to improve your lifestyle, support loved ones, or simply gain reliable health knowledge, this event offers valuable takeaways for people of all ages.</p>
+</div>
+</div>
+</section>
 
-        <div class="meta-card">
-          <span>📍</span>
-          <p>Kannada Bhavan</p>
-        </div>
-      </div>
+<section>
+<div class="container">
+<h2>Event Highlights</h2>
+<div class="grid">
+<div class="feature">❤️ <strong>Heart Health Awareness</strong><br>Understand key cardiovascular health factors.</div>
+<div class="feature">🥗 <strong>Lifestyle & Nutrition Tips</strong><br>Healthy habits for a stronger heart.</div>
+<div class="feature">🩺 <strong>Preventive Screening</strong><br>Importance of regular checkups.</div>
+<div class="feature">👨‍⚕️ <strong>Expert Insights</strong><br>Learn from health discussions.</div>
+<div class="feature">🌱 <strong>Community Wellness</strong><br>Promote healthier living together.</div>
+<div class="feature">💬 <strong>Interactive Q&A</strong><br>Get answers to your questions.</div>
+</div>
+</div>
+</section>
 
-      <a
-        href="PLACE_GOOGLE_FORM_LINK_HERE"
-        target="_blank"
-        class="btn-primary"
-      >
-        RSVP Now
-      </a>
-    </div>
-  </header>
+<section>
+<div class="container">
+<h2>Event Information</h2>
+<div class="grid">
+<div class="info"><strong>Venue</strong><br>Kannada Bhavan</div>
+<div class="info"><strong>Date</strong><br>14 June 2026</div>
+<div class="info"><strong>Time</strong><br>04:00 PM</div>
+<div class="info"><strong>Organizer</strong><br>Arul's Alpha Academy</div>
+</div>
+</div>
+</section>
 
-  <!-- Countdown -->
-  <section class="countdown-section">
-    <h2>Countdown to the Event</h2>
+<section style="text-align:center">
+<div class="container">
+<h2>Reserve Your Seat</h2>
+<p>Join us for this important community awareness event.</p><br>
+<a class="btn" href="PLACE_GOOGLE_FORM_LINK_HERE" target="_blank">Reserve Your Seat</a>
+</div>
+</section>
 
-    <div id="countdown" class="countdown">
-      <div class="time-box">
-        <span id="days">00</span>
-        <p>Days</p>
-      </div>
+<footer>
+<h3>Healthy Heart Awareness Program</h3>
+<p>Hosted by Arul's Alpha Academy</p>
+<p>© 2026 Arul's Alpha Academy</p>
+</footer>
 
-      <div class="time-box">
-        <span id="hours">00</span>
-        <p>Hours</p>
-      </div>
+<script>
+const targetDate = new Date("June 14, 2026 16:00:00").getTime();
+function updateCountdown(){
+const now = new Date().getTime();
+const distance = targetDate - now;
+if(distance <= 0){
+document.getElementById("countdown").style.display="none";
+document.getElementById("status").innerText="The Event Has Started";
+return;
+}
+document.getElementById("days").innerText=Math.floor(distance/(1000*60*60*24));
+document.getElementById("hours").innerText=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+document.getElementById("minutes").innerText=Math.floor((distance%(1000*60*60))/(1000*60));
+document.getElementById("seconds").innerText=Math.floor((distance%(1000*60))/1000);
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+</script>
 
-      <div class="time-box">
-        <span id="minutes">00</span>
-        <p>Minutes</p>
-      </div>
-
-      <div class="time-box">
-        <span id="seconds">00</span>
-        <p>Seconds</p>
-      </div>
-    </div>
-
-    <p id="event-status"></p>
-  </section>
-
-  <!-- About -->
-  <section class="section">
-    <div class="container">
-      <h2>About the Event</h2>
-
-      <div class="card">
-        <p>
-          Heart disease remains one of the leading health concerns worldwide,
-          yet many heart-related conditions can be prevented through awareness,
-          healthy lifestyle choices, and regular medical checkups. The Healthy
-          Heart Awareness Program, hosted by Arul's Alpha Academy, is designed
-          to empower individuals and families with practical knowledge that can
-          help improve long-term cardiovascular health.
-        </p>
-
-        <p>
-          This community-focused event will explore the importance of
-          preventive care, balanced nutrition, physical activity, stress
-          management, and routine health screenings. Participants will gain a
-          deeper understanding of common risk factors and learn how small,
-          consistent lifestyle improvements can contribute to a healthier
-          future.
-        </p>
-
-        <p>
-          Attendees can expect engaging discussions, expert guidance, wellness
-          insights, and opportunities to ask questions about maintaining a
-          healthy heart. Whether you are looking to improve your own wellbeing,
-          support a loved one, or simply stay informed about modern preventive
-          healthcare practices, this event offers valuable information that can
-          benefit people of all ages.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Highlights -->
-  <section class="section highlights">
-    <div class="container">
-      <h2>Event Highlights</h2>
-
-      <div class="grid">
-        <div class="feature-card">
-          <div class="icon">❤️</div>
-          <h3>Heart Health Awareness</h3>
-          <p>Understand key factors affecting cardiovascular wellness.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="icon">🥗</div>
-          <h3>Lifestyle & Nutrition Tips</h3>
-          <p>Learn sustainable habits that support heart health.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="icon">🩺</div>
-          <h3>Preventive Screening</h3>
-          <p>Discover the importance of regular health checkups.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="icon">👨‍⚕️</div>
-          <h3>Expert Insights</h3>
-          <p>Gain practical knowledge from healthcare discussions.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="icon">🌱</div>
-          <h3>Community Wellness</h3>
-          <p>Promote healthier lifestyles within your community.</p>
-        </div>
-
-        <div class="feature-card">
-          <div class="icon">💬</div>
-          <h3>Interactive Q&A</h3>
-          <p>Get answers to common questions about heart health.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Event Info -->
-  <section class="section">
-    <div class="container">
-      <h2>Event Information</h2>
-
-      <div class="info-grid">
-        <div class="info-card">
-          <h3>Venue</h3>
-          <p>Kannada Bhavan</p>
-        </div>
-
-        <div class="info-card">
-          <h3>Date</h3>
-          <p>14 June 2026</p>
-        </div>
-
-        <div class="info-card">
-          <h3>Time</h3>
-          <p>04:00 PM</p>
-        </div>
-
-        <div class="info-card">
-          <h3>Organizer</h3>
-          <p>Arul's Alpha Academy</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- RSVP -->
-  <section class="rsvp">
-    <div class="container">
-      <h2>Reserve Your Seat Today</h2>
-
-      <p>
-        Join us for an inspiring community event focused on heart health,
-        prevention, and wellness.
-      </p>
-
-      <a
-        href="PLACE_GOOGLE_FORM_LINK_HERE"
-        target="_blank"
-        class="btn-primary large"
-      >
-        Reserve Your Seat
-      </a>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <h3>Healthy Heart Awareness Program</h3>
-    <p>Hosted by Arul's Alpha Academy</p>
-    <p>© 2026 Arul's Alpha Academy. All Rights Reserved.</p>
-  </footer>
-
-  <script src="script.js"></script>
 </body>
 </html>
